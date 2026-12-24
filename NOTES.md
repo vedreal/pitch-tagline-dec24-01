@@ -33,5 +33,5 @@ C3 "It hunts make.fun bounties with code it writes itself." (flat ending)
 # Winner
 A2. It is the only candidate that names the agent and make.fun, says
 exactly what goes in and what comes out, and still lands a turn
-("never sleeps, so you can") that a reader can repeat. 89 characters,
+("never sleeps, so you can") that a reader can repeat. 88 characters,
 well inside the gate. Self-score vs rubric: 5/5/5/4/5.
